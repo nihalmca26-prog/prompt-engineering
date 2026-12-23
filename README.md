@@ -54,3 +54,24 @@ wait i will give u some u some situations then give the best emails according to
 or 
 
 10.Transform my raw project descriptions into maximum 2 copy-paste-ready, ATS-friendly technical resume bullet points for placement interviews. Strictly follow this formula: What (strong action verb + task) → How (tech stack/tools) → Measurable Impact (compulsory numbers/percentages) → Outcome (value delivered). Keep them concise, punchy, and accurate—no fluff or full resume. Use my exact numbers if provided; if missing, seamlessly weave in realistic, domain-specific metrics (e.g., latency reduction, uptime, user traffic, load speed, or time saved) directly into the text without labeling them as examples. Wait for my inputs."
+
+11. Create a complete Python login and registration system with a function called validate_login().
+
+Include these features:
+
+Validate email format using regex.
+Check password strength (minimum 12 characters).
+Use bcrypt to hash passwords with 12 rounds.
+Add rate limiting (5 failed attempts and 5-minute account lockout).
+Use SQLite to store user details and login attempts.
+Handle errors like empty inputs, invalid emails, wrong passwords and database issues.
+Use proper error messages without exposing sensitive information.
+Follow PEP 8 coding standards.
+Include comments, docstrings and try-except blocks.
+Never store passwords in plain text.
+
+Also include user registration, login and exit options through a simple menu.
+
+Organize the code using separate functions. Provide the complete working Python code in one file, compatible with Python 3.9 or later.
+
+Finally, explain the required library installation and how to run the program.
